@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 680" class="chart" role="img" aria-labelledby="fund-exits-fig1-title fund-exits-fig1-desc" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<title id="fund-exits-fig1-title">Fund and evidence timelines</title>
+<desc id="fund-exits-fig1-desc">Schematic exit pressure before a particular evidence threshold. Positions do not represent fixed stages or actual durations.</desc>
+<text x="90" y="148" font-size="28" text-anchor="start" font-weight="400" fill="currentColor">Fund life</text>
+<text x="610" y="67" font-size="26" text-anchor="middle" font-weight="400" fill="currentColor">Exit pressure</text>
+<text x="860" y="112" font-size="26" text-anchor="middle" font-weight="400" fill="currentColor">Evidence threshold</text>
+<path d="M610 100 L610 565" fill="none" stroke="#634bff" stroke-width="3" stroke-dasharray="10 9"/>
+<path d="M860 140 L860 565" fill="none" stroke="#ad9cff" stroke-width="3" stroke-dasharray="10 9"/>
+<rect x="90" y="180" width="400" height="82" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<rect x="490" y="180" width="510" height="82" rx="16" fill="#ad9cff" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="290" y="231" font-size="30" text-anchor="middle" font-weight="400" fill="white">Investment period</text>
+<text x="745" y="231" font-size="30" text-anchor="middle" font-weight="400" fill="#17132d">Exit period</text>
+<path d="M90 290 L1010 290" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="M996 280 L1010 290 L996 300" fill="none" stroke="currentColor" stroke-width="3"/>
+<text x="90" y="370" font-size="28" text-anchor="start" font-weight="400" fill="currentColor">Drug development</text>
+<rect x="90" y="400" width="180" height="82" rx="16" fill="none" stroke="#ad9cff" stroke-width="2.5"/>
+<rect x="280" y="400" width="180" height="82" rx="16" fill="none" stroke="#ad9cff" stroke-width="2.5"/>
+<rect x="470" y="400" width="380" height="82" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<rect x="860" y="400" width="140" height="82" rx="16" fill="#ad9cff" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="180" y="451" font-size="26" text-anchor="middle" font-weight="400" fill="currentColor">Discovery</text>
+<text x="370" y="451" font-size="26" text-anchor="middle" font-weight="400" fill="currentColor">Preclinical</text>
+<text x="660" y="451" font-size="30" text-anchor="middle" font-weight="400" fill="white">Clinical</text>
+<text x="930" y="451" font-size="27" text-anchor="middle" font-weight="400" fill="#17132d">Market</text>
+<path d="M90 510 L1010 510" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="M996 500 L1010 510 L996 520" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="M610 580 L860 580" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M846 570 L860 580 L846 590" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M624 570 L610 580 L624 590" fill="none" stroke="#634bff" stroke-width="3"/>
+<text x="735" y="632" font-size="28" text-anchor="middle" font-weight="400" fill="currentColor">Horizon mismatch</text>
+</svg>

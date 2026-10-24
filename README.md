@@ -87,6 +87,30 @@ scene-break line into a styled element — Kramdown would otherwise read it as a
 empty list item. Volume assignments live in the `VOLUMES` table in that
 script.
 
+### Importing a WeChat article
+
+```sh
+python3 script/fetch_wechat.py 'https://mp.weixin.qq.com/s/ARTICLE' /tmp/wechat-article
+```
+
+This standard-library Python script saves the public page, a structured body,
+metadata (including the original publication time), and downloaded images in
+a new staging directory. It checks for the article body and rejects verification
+or error pages. If a request returns a verification page, it stops; a successful
+fetch does not require browser automation. `--html FILE` processes a previously
+saved page, and `--no-images` extracts image URLs without downloading them.
+
+Use the staged content to prepare the Chinese post and its English translation;
+keep their date, ASCII slug, `ref` and `wechat_url` identical. Preserve the source
+paragraphs, references and figure order, and translate captions and image labels
+for the English edition. Move publication images into `assets/img/posts/<slug>/`;
+keep the raw page and staging files outside the public site. WeChat headings may
+be styled paragraphs, so review their hierarchy before converting to Markdown.
+The shared blog layout already supplies the title, reading time and account card.
+
+For `fund-exits-and-evidence-maturity`, the Chinese post retains the three
+original PNGs; `script/make_fund_exit_diagrams.py` generates the English SVGs.
+
 ### Charts in a post
 
 Charts imported from WeChat arrive as raster images with the labels burnt in,

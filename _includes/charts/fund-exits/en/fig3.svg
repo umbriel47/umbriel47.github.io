@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 680" class="chart" role="img" aria-labelledby="fund-exits-fig3-title fund-exits-fig3-desc" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<title id="fund-exits-fig3-title">Longer horizons and diversification are separate choices</title>
+<desc id="fund-exits-fig3-desc">A concentrated, short-horizon case is compared with a combined diversified, longer-holding design. The right panel is not the specific mega-fund structure in the cited paper.</desc>
+<rect x="60" y="80" width="410" height="160" rx="16" fill="none" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="265" y="145" font-size="30" text-anchor="middle" font-weight="400" fill="currentColor">One large project</text>
+<text x="265" y="194" font-size="30" text-anchor="middle" font-weight="400" fill="currentColor">+ short fund life</text>
+<path d="M265 260 L265 325" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M254 309 L265 325 L276 309" fill="none" stroke="#634bff" stroke-width="3"/>
+<text x="265" y="380" font-size="29" text-anchor="middle" font-weight="400" fill="currentColor">Forced early exit</text>
+<rect x="550" y="60" width="470" height="350" rx="16" fill="none" stroke="#634bff" stroke-width="2.5"/>
+<text x="785" y="110" font-size="25" text-anchor="middle" font-weight="400" fill="currentColor">Diversification + longer holding</text>
+<rect x="590" y="150" width="120" height="76" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<text x="650" y="181" font-size="22" text-anchor="middle" font-weight="400" fill="white">Drug</text>
+<text x="650" y="209" font-size="22" text-anchor="middle" font-weight="400" fill="white">candidate</text>
+<rect x="725" y="150" width="120" height="76" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<text x="785" y="181" font-size="22" text-anchor="middle" font-weight="400" fill="white">Drug</text>
+<text x="785" y="209" font-size="22" text-anchor="middle" font-weight="400" fill="white">candidate</text>
+<rect x="860" y="150" width="120" height="76" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<text x="920" y="181" font-size="22" text-anchor="middle" font-weight="400" fill="white">Drug</text>
+<text x="920" y="209" font-size="22" text-anchor="middle" font-weight="400" fill="white">candidate</text>
+<rect x="590" y="250" width="120" height="76" rx="16" fill="#ad9cff" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="650" y="281" font-size="22" text-anchor="middle" font-weight="400" fill="#17132d">Drug</text>
+<text x="650" y="309" font-size="22" text-anchor="middle" font-weight="400" fill="#17132d">candidate</text>
+<rect x="725" y="250" width="120" height="76" rx="16" fill="#ad9cff" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="785" y="281" font-size="22" text-anchor="middle" font-weight="400" fill="#17132d">Drug</text>
+<text x="785" y="309" font-size="22" text-anchor="middle" font-weight="400" fill="#17132d">candidate</text>
+<rect x="860" y="250" width="120" height="76" rx="16" fill="#ad9cff" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="920" y="281" font-size="22" text-anchor="middle" font-weight="400" fill="#17132d">Drug</text>
+<text x="920" y="309" font-size="22" text-anchor="middle" font-weight="400" fill="#17132d">candidate</text>
+<text x="785" y="380" font-size="26" text-anchor="middle" font-weight="400" fill="currentColor">Long-horizon capital pool</text>
+<rect x="110" y="475" width="390" height="95" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<rect x="580" y="475" width="390" height="95" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<text x="305" y="533" font-size="29" text-anchor="middle" font-weight="400" fill="white">Extend the horizon</text>
+<text x="775" y="533" font-size="29" text-anchor="middle" font-weight="400" fill="white">Diversify assets</text>
+<text x="540" y="629" font-size="22" text-anchor="middle" font-weight="400" fill="currentColor">The two choices can be adjusted separately; right: a combined illustration</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 680" class="chart" role="img" aria-labelledby="fund-exits-fig2-title fund-exits-fig2-desc" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<title id="fund-exits-fig2-title">Conditional transfer of validation risk</title>
+<desc id="fund-exits-fig2-desc">If commercial follow-on financing leaves necessary validation unfunded, the public sector may fund research and patients may bear extra waiting time and costs. These are conditional pathways.</desc>
+<text x="650" y="78" font-size="28" text-anchor="middle" font-weight="400" fill="currentColor">Direction of risk transfer</text>
+<rect x="50" y="260" width="220" height="110" rx="16" fill="#634bff" stroke="#634bff" stroke-width="2.5"/>
+<text x="160" y="326" font-size="29" text-anchor="middle" font-weight="400" fill="white">Capital exit</text>
+<path d="M280 315 L333 315" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M319 305 L333 315 L319 325" fill="none" stroke="#634bff" stroke-width="3"/>
+<rect x="350" y="260" width="260" height="110" rx="16" fill="none" stroke="#634bff" stroke-width="2.5"/>
+<text x="480" y="308" font-size="28" text-anchor="middle" font-weight="400" fill="currentColor">Incomplete</text>
+<text x="480" y="344" font-size="28" text-anchor="middle" font-weight="400" fill="currentColor">validation</text>
+<path d="M610 315 L655 315" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M655 190 L655 470" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M655 190 L705 190" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M691 180 L705 190 L691 200" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M655 470 L705 470" fill="none" stroke="#634bff" stroke-width="3"/>
+<path d="M691 460 L705 470 L691 480" fill="none" stroke="#634bff" stroke-width="3"/>
+<rect x="720" y="120" width="320" height="140" rx="16" fill="none" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="880" y="174" font-size="30" text-anchor="middle" font-weight="400" fill="currentColor">Public sector</text>
+<text x="880" y="211" font-size="23" text-anchor="middle" font-weight="400" fill="currentColor">Research funding and</text>
+<text x="880" y="241" font-size="23" text-anchor="middle" font-weight="400" fill="currentColor">public institutions</text>
+<rect x="720" y="400" width="320" height="140" rx="16" fill="none" stroke="#ad9cff" stroke-width="2.5"/>
+<text x="880" y="456" font-size="30" text-anchor="middle" font-weight="400" fill="currentColor">Patients</text>
+<text x="880" y="502" font-size="23" text-anchor="middle" font-weight="400" fill="currentColor">Waiting time and costs</text>
+<text x="540" y="606" font-size="25" text-anchor="middle" font-weight="400" fill="currentColor">When commercial follow-on financing does not</text>
+<text x="540" y="641" font-size="25" text-anchor="middle" font-weight="400" fill="currentColor">cover the necessary validation</text>
+</svg>
