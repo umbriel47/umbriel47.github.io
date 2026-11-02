@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" class="chart" role="img" aria-labelledby="city-ageing-fig1-title city-ageing-fig1-desc" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<title id="city-ageing-fig1-title">Innovation, depreciation and urban ageing</title>
+<desc id="city-ageing-fig1-desc">Conceptual curves of innovation output, maintenance costs and an intervention pathway. There are no measured time or cost scales.</desc>
+<text x="35" y="38" font-size="25" text-anchor="start" fill="currentColor" font-weight="600">System throughput and cost</text>
+<path d="M125 80 V620 H1110" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M115 88 L125 62 L135 88 Z" fill="currentColor"/>
+<path d="M1098 610 L1125 620 L1098 630 Z" fill="currentColor"/>
+<path d="M660 100 V620" fill="none" stroke="#634bff" stroke-width="3" stroke-dasharray="12 9"/>
+<path d="M145 570 C330 250 465 175 660 270 C850 330 1005 410 1080 490" fill="none" stroke="#634bff" stroke-width="6"/>
+<path d="M145 590 C395 540 555 435 660 270 C805 60 980 80 1075 145" fill="none" stroke="currentColor" stroke-width="6"/>
+<path d="M660 270 C785 175 935 170 1070 185" fill="none" stroke="#ad9cff" stroke-width="6" stroke-dasharray="12 9"/>
+<circle cx="660" cy="270" r="11" fill="#634bff" stroke="currentColor" stroke-width="3"/>
+<text x="380" y="165" font-size="28" text-anchor="middle" fill="#634bff" font-weight="600" class="accent-text">Superlinear</text>
+<text x="380" y="201" font-size="28" text-anchor="middle" fill="#634bff" font-weight="600" class="accent-text">innovation output</text>
+<text x="948" y="64" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">Physical depreciation</text>
+<text x="948" y="96" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">and maintenance costs</text>
+<text x="930" y="242" font-size="24" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">Autophagic clearance and</text>
+<text x="930" y="273" font-size="24" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">spatial reprogramming</text>
+<rect x="475" y="355" width="370" height="82" rx="12" fill="#634bff" stroke="#634bff" stroke-opacity="1" stroke-width="2.5"/>
+<text x="660" y="389" font-size="26" text-anchor="middle" fill="white" font-weight="600">Structural rigidity:</text>
+<text x="660" y="422" font-size="26" text-anchor="middle" fill="white" font-weight="600">point for intervention</text>
+<rect x="205" y="530" width="350" height="65" rx="12" fill="var(--bg, #fcfcfa)" stroke="#ad9cff" stroke-opacity="1" stroke-width="2.5"/>
+<text x="380" y="556" font-size="23" text-anchor="middle" fill="#634bff" font-weight="600" class="accent-text">Growth: innovation</text>
+<text x="380" y="584" font-size="23" text-anchor="middle" fill="#634bff" font-weight="600" class="accent-text">covers depreciation</text>
+<rect x="770" y="530" width="320" height="65" rx="12" fill="#25203f" stroke="#25203f" stroke-opacity="1" stroke-width="2.5"/>
+<text x="930" y="556" font-size="23" text-anchor="middle" fill="white" font-weight="600">Ageing: maintenance</text>
+<text x="930" y="584" font-size="23" text-anchor="middle" fill="white" font-weight="600">consumes the surplus</text>
+<text x="625" y="700" font-size="28" text-anchor="middle" fill="currentColor" font-weight="600">Urban evolution and accumulation of built stock</text>
+</svg>

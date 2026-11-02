@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" class="chart" role="img" aria-labelledby="city-ageing-fig2-title city-ageing-fig2-desc" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<title id="city-ageing-fig2-title">Biological ageing and urban decline</title>
+<desc id="city-ageing-fig2-desc">An analogy between visible ageing and four functional mechanisms in organisms and urban systems: vascular, neural, autophagic and epigenetic decline.</desc>
+<rect x="40" y="25" width="600" height="80" rx="12" fill="#25203f" stroke="#25203f" stroke-opacity="1" stroke-width="2.5"/>
+<rect x="800" y="25" width="600" height="80" rx="12" fill="#634bff" stroke="#634bff" stroke-opacity="1" stroke-width="2.5"/>
+<text x="340" y="60" font-size="29" text-anchor="middle" fill="white" font-weight="600">Biological ageing mechanisms</text>
+<text x="340" y="91" font-size="24" text-anchor="middle" fill="white" font-weight="400">(hallmarks)</text>
+<text x="1100" y="77" font-size="30" text-anchor="middle" fill="white" font-weight="600">Urban system decline</text>
+<rect x="40" y="140" width="600" height="140" rx="12" fill="none" stroke="#ad9cff" stroke-opacity="1" stroke-width="2.5"/>
+<text x="340" y="189.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">Visible ageing: skin and matrix</text>
+<text x="340" y="227.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">Collagen crosslinking; impaired epidermal</text>
+<text x="340" y="254.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">barrier</text>
+<path d="M650 210 H785" fill="none" stroke="#634bff" stroke-width="4"/>
+<path d="M767 200 L785 210 L767 220 Z" fill="#634bff"/>
+<rect x="800" y="140" width="600" height="140" rx="12" fill="none" stroke="#634bff" stroke-opacity="1" stroke-width="2.5"/>
+<text x="1100" y="174.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">Façade carbonation; locked surfaces and</text>
+<text x="1100" y="204.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">utility corridors</text>
+<text x="1100" y="242.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">Peeling walls; irreversibly crowded shallow</text>
+<text x="1100" y="269.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">subsurface</text>
+<rect x="40" y="345" width="600" height="140" rx="12" fill="none" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="340" y="379.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">Vascular stiffening and mitochondrial</text>
+<text x="340" y="409.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">dysfunction</text>
+<text x="340" y="447.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">Blocked microcirculation; lower energy</text>
+<text x="340" y="474.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">conversion efficiency</text>
+<path d="M650 415 H785" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M767 405 L785 415 L767 425 Z" fill="currentColor"/>
+<rect x="800" y="345" width="600" height="140" rx="12" fill="#ad9cff" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="1100" y="379.0" font-size="25" text-anchor="middle" fill="#17132d" font-weight="600">Encrusted water networks; carbon- and</text>
+<text x="1100" y="409.0" font-size="25" text-anchor="middle" fill="#17132d" font-weight="600">energy-intensive grids</text>
+<text x="1100" y="447.0" font-size="22" text-anchor="middle" fill="#17132d" font-weight="400">Flooding and pipe bursts; metabolic waste</text>
+<text x="1100" y="474.0" font-size="22" text-anchor="middle" fill="#17132d" font-weight="400">accumulation</text>
+<rect x="40" y="500" width="600" height="140" rx="12" fill="none" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="340" y="549.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">Synaptic decline and dulled sensation</text>
+<text x="340" y="587.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">Impaired signal transmission; delayed stress</text>
+<text x="340" y="614.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">responses</text>
+<path d="M650 570 H785" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M767 560 L785 570 L767 580 Z" fill="currentColor"/>
+<rect x="800" y="500" width="600" height="140" rx="12" fill="#ad9cff" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="1100" y="534.0" font-size="25" text-anchor="middle" fill="#17132d" font-weight="600">Infrastructure blind spots; rigid</text>
+<text x="1100" y="564.0" font-size="25" text-anchor="middle" fill="#17132d" font-weight="600">bureaucratic approvals</text>
+<text x="1100" y="602.0" font-size="22" text-anchor="middle" fill="#17132d" font-weight="400">Local risks fail to travel upwards; delayed</text>
+<text x="1100" y="629.0" font-size="22" text-anchor="middle" fill="#17132d" font-weight="400">policy responses</text>
+<rect x="40" y="655" width="600" height="140" rx="12" fill="none" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="340" y="702.5" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">Disabled macroautophagy and accumulated</text>
+<text x="340" y="732.5" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">senescent cells</text>
+<text x="340" y="770.5" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">Zombie cells persist; chronic inflammation</text>
+<path d="M650 725 H785" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M767 715 L785 725 L767 735 Z" fill="currentColor"/>
+<rect x="800" y="655" width="600" height="140" rx="12" fill="#634bff" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="1100" y="689.0" font-size="25" text-anchor="middle" fill="white" font-weight="600">Idle factories and zombie firms resist</text>
+<text x="1100" y="719.0" font-size="25" text-anchor="middle" fill="white" font-weight="600">clearance</text>
+<text x="1100" y="757.0" font-size="22" text-anchor="middle" fill="white" font-weight="400">Central land is occupied; municipal funds keep</text>
+<text x="1100" y="784.0" font-size="22" text-anchor="middle" fill="white" font-weight="400">draining</text>
+<rect x="40" y="810" width="600" height="140" rx="12" fill="none" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="340" y="844.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">Epigenetic lock-in and stem cell</text>
+<text x="340" y="874.0" font-size="25" text-anchor="middle" fill="currentColor" font-weight="600">exhaustion</text>
+<text x="340" y="912.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">Silenced repair genes; depleted regenerative</text>
+<text x="340" y="939.0" font-size="22" text-anchor="middle" fill="#634bff" font-weight="400" class="accent-text">capacity</text>
+<path d="M650 880 H785" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M767 870 L785 880 L767 890 Z" fill="currentColor"/>
+<rect x="800" y="810" width="600" height="140" rx="12" fill="#25203f" stroke="currentColor" stroke-opacity="1" stroke-width="2.5"/>
+<text x="1100" y="844.0" font-size="25" text-anchor="middle" fill="white" font-weight="600">Single-use zoning locks; lost niches for</text>
+<text x="1100" y="874.0" font-size="25" text-anchor="middle" fill="white" font-weight="600">experimentation</text>
+<text x="1100" y="912.0" font-size="22" text-anchor="middle" fill="#ad9cff" font-weight="400">Fragmented ownership and NIMBYism; youth and</text>
+<text x="1100" y="939.0" font-size="22" text-anchor="middle" fill="#ad9cff" font-weight="400">innovation leave</text>
+<path d="M40 313 H475" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="12 9"/>
+<path d="M965 313 H1400" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="12 9"/>
+<text x="720" y="321" font-size="28" text-anchor="middle" fill="currentColor" font-weight="600">Deep functional ageing</text>
+</svg>
