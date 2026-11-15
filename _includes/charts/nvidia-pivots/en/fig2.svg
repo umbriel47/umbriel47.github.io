@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1200 880" role="img" aria-labelledby="nv2-title nv2-desc">
+<title id="nv2-title">Four pivots in NVIDIA’s evolution</title>
+<desc id="nv2-desc">Four stages: survive NV2 through Direct3D; broaden GPU computing with CUDA; leave phone basebands and focus on AI; acquire Mellanox and extend computing to the data-center scale.</desc>
+<defs><marker id="nv2-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="#7563ff"/></marker></defs>
+<g font-family="system-ui, -apple-system, sans-serif" fill="currentColor">
+<text x="600" y="48" text-anchor="middle" font-size="32" font-weight="650">Four pivots across 33 years</text>
+<rect x="25" y="100" width="265" height="500" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="currentColor" stroke-width="2"/>
+<text x="157.5" y="132" text-anchor="middle" font-size="23" font-weight="650">1 · Survive the</text>
+<text x="157.5" y="160" text-anchor="middle" font-size="23" font-weight="650">graphics crisis</text>
+<text x="157.5" y="196" text-anchor="middle" font-size="20" font-weight="400">Acknowledge the NV2</text>
+<text x="157.5" y="223" text-anchor="middle" font-size="20" font-weight="400">failure</text>
+<text x="157.5" y="259" text-anchor="middle" font-size="20" font-weight="400">Switch to Direct3D</text>
+<text x="157.5" y="295" text-anchor="middle" font-size="20" font-weight="400">Six-month engineering</text>
+<text x="157.5" y="322" text-anchor="middle" font-size="20" font-weight="400">cadence</text>
+<text x="157.5" y="358" text-anchor="middle" font-size="20" font-weight="400">Define the GPU</text>
+<text x="157.5" y="385" text-anchor="middle" font-size="20" font-weight="400">category</text>
+<path d="M295,345 L312,345" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv2-arrow)"/>
+<rect x="320" y="100" width="265" height="500" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="#7563ff" stroke-width="2"/>
+<text x="452.5" y="132" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">2 · Generalize GPU</text>
+<text x="452.5" y="160" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">computing</text>
+<text x="452.5" y="196" text-anchor="middle" font-size="20" font-weight="400">Unified shader</text>
+<text x="452.5" y="223" text-anchor="middle" font-size="20" font-weight="400">architecture</text>
+<text x="452.5" y="259" text-anchor="middle" font-size="20" font-weight="400">CUDA in consumer GPUs</text>
+<text x="452.5" y="295" text-anchor="middle" font-size="20" font-weight="400">Invest ahead of</text>
+<text x="452.5" y="322" text-anchor="middle" font-size="20" font-weight="400">revenue</text>
+<text x="452.5" y="358" text-anchor="middle" font-size="20" font-weight="400">Enable the deep-</text>
+<text x="452.5" y="385" text-anchor="middle" font-size="20" font-weight="400">learning boom</text>
+<path d="M590,345 L607,345" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv2-arrow)"/>
+<rect x="615" y="100" width="265" height="500" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="currentColor" stroke-width="2"/>
+<text x="747.5" y="132" text-anchor="middle" font-size="23" font-weight="650">3 · Retreat and</text>
+<text x="747.5" y="160" text-anchor="middle" font-size="23" font-weight="650">refocus</text>
+<text x="747.5" y="196" text-anchor="middle" font-size="20" font-weight="400">Exit phone basebands</text>
+<text x="747.5" y="232" text-anchor="middle" font-size="20" font-weight="400">Deepen cuDNN</text>
+<text x="747.5" y="259" text-anchor="middle" font-size="20" font-weight="400">capabilities</text>
+<text x="747.5" y="295" text-anchor="middle" font-size="20" font-weight="400">Introduce Tensor</text>
+<text x="747.5" y="322" text-anchor="middle" font-size="20" font-weight="400">Cores</text>
+<text x="747.5" y="358" text-anchor="middle" font-size="20" font-weight="400">Co-design hardware</text>
+<text x="747.5" y="385" text-anchor="middle" font-size="20" font-weight="400">and software</text>
+<path d="M885,345 L902,345" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv2-arrow)"/>
+<rect x="910" y="100" width="265" height="500" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="#7563ff" stroke-width="2"/>
+<text x="1042.5" y="132" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">4 · Build data-</text>
+<text x="1042.5" y="160" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">center systems</text>
+<text x="1042.5" y="196" text-anchor="middle" font-size="20" font-weight="400">Acquire Mellanox</text>
+<text x="1042.5" y="232" text-anchor="middle" font-size="20" font-weight="400">High-speed rack</text>
+<text x="1042.5" y="259" text-anchor="middle" font-size="20" font-weight="400">interconnects</text>
+<text x="1042.5" y="295" text-anchor="middle" font-size="20" font-weight="400">Physical AI and large</text>
+<text x="1042.5" y="322" text-anchor="middle" font-size="20" font-weight="400">biological models</text>
+<text x="1042.5" y="358" text-anchor="middle" font-size="20" font-weight="400">The data center is</text>
+<text x="1042.5" y="385" text-anchor="middle" font-size="20" font-weight="400">the computer</text>
+<path d="M70,658 L1125,658" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv2-arrow)"/>
+<text x="600" y="713" text-anchor="middle" font-size="28" font-weight="650">The unit of computing expands</text>
+<text x="600" y="752" text-anchor="middle" font-size="23" font-weight="400">From a 3D accelerator to a high-speed cluster of thousands of GPUs</text>
+<rect x="55" y="785" width="1090" height="65" rx="12" fill="#7563ff" fill-opacity="0.08"/>
+<text x="600" y="825" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">Full-stack software + rapid iteration + the discipline to abandon a failed path</text>
+</g></svg>

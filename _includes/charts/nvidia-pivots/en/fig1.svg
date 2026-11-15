@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1200 840" role="img" aria-labelledby="nv1-title nv1-desc">
+<title id="nv1-title">Two organizational structures</title>
+<desc id="nv1-desc">Schematic: a divisional hierarchy filters frontline signals through management layers. NVIDIA under Huang uses many direct reports, shared mission-based teams and T5T emails to connect frontline observations with leadership.</desc>
+<defs><marker id="nv1-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="#7563ff"/></marker></defs>
+<g font-family="system-ui, -apple-system, sans-serif" fill="currentColor">
+<text x="300" y="45" text-anchor="middle" font-size="28" font-weight="650">Conventional divisional hierarchy</text>
+<text x="900" y="45" text-anchor="middle" font-size="28" font-weight="650" class="accent-text" fill="#7563ff">NVIDIA under Huang</text>
+<path d="M600,65 V795" stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="8 9"/>
+<rect x="175" y="90" width="250" height="90" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="currentColor" stroke-width="2"/>
+<text x="300.0" y="122" text-anchor="middle" font-size="23" font-weight="650">CEO</text>
+<path d="M300,185 L300,225" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv1-arrow)"/>
+<rect x="45" y="240" width="240" height="105" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="currentColor" stroke-width="2"/>
+<text x="165.0" y="272" text-anchor="middle" font-size="23" font-weight="650">Business unit A</text>
+<rect x="315" y="240" width="240" height="105" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="currentColor" stroke-width="2"/>
+<text x="435.0" y="272" text-anchor="middle" font-size="23" font-weight="650">Business unit B</text>
+<path d="M165,350 V380 H435 V350 M300,380 V413" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv1-arrow)"/>
+<rect x="65" y="430" width="470" height="130" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="currentColor" stroke-width="2"/>
+<text x="300.0" y="462" text-anchor="middle" font-size="23" font-weight="650">Directors and managers</text>
+<text x="300.0" y="498" text-anchor="middle" font-size="20" font-weight="400">Multiple layers filter information</text>
+<path d="M300,565 L300,605" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv1-arrow)"/>
+<rect x="65" y="625" width="470" height="145" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="currentColor" stroke-width="2"/>
+<text x="300.0" y="657" text-anchor="middle" font-size="23" font-weight="650">Frontline engineering and R&amp;D</text>
+<text x="300.0" y="693" text-anchor="middle" font-size="20" font-weight="400">Separate P&amp;L priorities; slower</text>
+<text x="300.0" y="720" text-anchor="middle" font-size="20" font-weight="400">coordination across divisions</text>
+<rect x="655" y="90" width="490" height="170" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="#7563ff" stroke-width="2"/>
+<text x="900.0" y="122" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">CEO and 50–60 direct reports</text>
+<text x="900.0" y="158" text-anchor="middle" font-size="20" font-weight="400">Group discussions share context; few</text>
+<text x="900.0" y="185" text-anchor="middle" font-size="20" font-weight="400">private one-on-one briefings</text>
+<path d="M900,280 L900,350" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv1-arrow)" marker-start="url(#nv1-arrow)"/>
+<rect x="655" y="370" width="490" height="170" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="#7563ff" stroke-width="2"/>
+<text x="900.0" y="402" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">“The mission is the boss”</text>
+<text x="900.0" y="438" text-anchor="middle" font-size="20" font-weight="400">Shared chip, systems and software teams;</text>
+<text x="900.0" y="465" text-anchor="middle" font-size="20" font-weight="400">resources regroup around missions</text>
+<path d="M900,560 L900,605" fill="none" stroke="#7563ff" stroke-width="3" marker-end="url(#nv1-arrow)" marker-start="url(#nv1-arrow)"/>
+<rect x="655" y="625" width="490" height="145" rx="12" fill="#7563ff" fill-opacity="0.07" stroke="#7563ff" stroke-width="2"/>
+<text x="900.0" y="657" text-anchor="middle" font-size="23" font-weight="650" class="accent-text" fill="#7563ff">Top-5 Things (T5T) emails</text>
+<text x="900.0" y="693" text-anchor="middle" font-size="20" font-weight="400">Frontline observations reach leadership</text>
+<text x="900.0" y="720" text-anchor="middle" font-size="20" font-weight="400">through a direct channel</text>
+<text x="600" y="817" text-anchor="middle" font-size="18" font-weight="400">Conceptual comparison based on the article; not an exhaustive organization chart.</text>
+</g></svg>
