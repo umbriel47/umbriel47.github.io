@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1200 870" role="img" aria-labelledby="ai1-title ai1-desc">
+<title id="ai1-title">Recipes and explanations</title><desc id="ai1-desc">A qualitative map: empirical craft develops practical capability before theory. AI expands that capability; extracting compact explanations from models is a further scientific task. Positions are conceptual, not measurements.</desc>
+<defs><marker id="ai1-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#7563ff"/></marker></defs>
+<g font-family="system-ui, -apple-system, sans-serif" fill="currentColor">
+<text x="600" y="40" text-anchor="middle" font-size="26" font-weight="650">Prescriptive knowledge (λ): recipes, prediction and control</text>
+<path d="M85,770 L85,75" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai1-arrow)"/>
+<path d="M85,770 L1155,770" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai1-arrow)"/>
+<rect x="135" y="570" width="345" height="155" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="307.5" y="603" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Empirical craft</text>
+<text x="307.5" y="645" text-anchor="middle" font-size="20" font-weight="400">Fire, metallurgy and early</text>
+<text x="307.5" y="672" text-anchor="middle" font-size="20" font-weight="400">steam engines</text>
+<rect x="185" y="335" width="390" height="170" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="380.0" y="368" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Engineering before theory</text>
+<text x="380.0" y="410" text-anchor="middle" font-size="20" font-weight="400">Surfactant flooding and early</text>
+<text x="380.0" y="437" text-anchor="middle" font-size="20" font-weight="400">pharmaceuticals</text>
+<rect x="135" y="95" width="405" height="170" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="337.5" y="128" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">AI-driven empirical</text>
+<text x="337.5" y="157" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">discovery</text>
+<text x="337.5" y="199" text-anchor="middle" font-size="20" font-weight="400">Accurate predictions; causal</text>
+<text x="337.5" y="226" text-anchor="middle" font-size="20" font-weight="400">explanations may lag</text>
+<rect x="745" y="395" width="400" height="170" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="945.0" y="428" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Scientific theory</text>
+<text x="945.0" y="470" text-anchor="middle" font-size="20" font-weight="400">Thermodynamics and pore-scale</text>
+<text x="945.0" y="497" text-anchor="middle" font-size="20" font-weight="400">multiphase flow</text>
+<rect x="745" y="95" width="400" height="170" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="945.0" y="128" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Understanding from models</text>
+<text x="945.0" y="170" text-anchor="middle" font-size="20" font-weight="400">Distill compact, testable causal</text>
+<text x="945.0" y="197" text-anchor="middle" font-size="20" font-weight="400">relations</text>
+<path d="M310,565 L355,515" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai1-arrow)"/>
+<path d="M350,330 L330,275" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai1-arrow)"/>
+<path d="M580,425 L735,475" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai1-arrow)"/>
+<text x="657" y="398" text-anchor="middle" font-size="18" font-weight="400">Theory catches up</text>
+<path d="M550,200 L735,200" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai1-arrow)"/>
+<text x="645" y="132" text-anchor="middle" font-size="20" font-weight="650" class="accent-text" fill="#7563ff">Reverse</text>
+<text x="645" y="160" text-anchor="middle" font-size="20" font-weight="650" class="accent-text" fill="#7563ff">distillation</text>
+<path d="M945,385 L945,275" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai1-arrow)" stroke-dasharray="8 8"/>
+<text x="620" y="817" text-anchor="middle" font-size="25" font-weight="650">Propositional knowledge (Ω): causal laws and compact explanations</text>
+<text x="620" y="851" text-anchor="middle" font-size="17" font-weight="400">Conceptual positions only; no quantitative scale is implied.</text>
+</g></svg>

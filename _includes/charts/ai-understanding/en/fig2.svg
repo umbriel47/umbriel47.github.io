@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1200 850" role="img" aria-labelledby="ai2-title ai2-desc">
+<title id="ai2-title">Two black boxes, two paths</title><desc id="ai2-desc">Observations of nature train an AI model. Direct use supplies practical recipes; studying the model through symbolic regression and interpretability may yield compact explanations.</desc>
+<defs><marker id="ai2-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#7563ff"/></marker></defs>
+<g font-family="system-ui, -apple-system, sans-serif" fill="currentColor">
+<text x="600" y="48" text-anchor="middle" font-size="30" font-weight="650">From predicting nature to understanding models</text>
+<rect x="30" y="165" width="310" height="465" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="185.0" y="198" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">First black box:</text>
+<text x="185.0" y="227" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">nature</text>
+<text x="185.0" y="269" text-anchor="middle" font-size="20" font-weight="400">Physical and biological</text>
+<text x="185.0" y="296" text-anchor="middle" font-size="20" font-weight="400">dynamics</text>
+<text x="185.0" y="335" text-anchor="middle" font-size="20" font-weight="400">High-dimensional, noisy</text>
+<text x="185.0" y="362" text-anchor="middle" font-size="20" font-weight="400">and coupled</text>
+<text x="185.0" y="401" text-anchor="middle" font-size="20" font-weight="400">Physical experiments are</text>
+<text x="185.0" y="428" text-anchor="middle" font-size="20" font-weight="400">costly and often</text>
+<text x="185.0" y="455" text-anchor="middle" font-size="20" font-weight="400">irreversible</text>
+<text x="185.0" y="494" text-anchor="middle" font-size="20" font-weight="400">Nature enacts its own</text>
+<text x="185.0" y="521" text-anchor="middle" font-size="20" font-weight="400">laws</text>
+<rect x="440" y="165" width="330" height="465" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="605.0" y="198" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Second black box: AI</text>
+<text x="605.0" y="240" text-anchor="middle" font-size="20" font-weight="400">Learned representations</text>
+<text x="605.0" y="267" text-anchor="middle" font-size="20" font-weight="400">and model parameters</text>
+<text x="605.0" y="306" text-anchor="middle" font-size="20" font-weight="400">Reversible virtual probes</text>
+<text x="605.0" y="345" text-anchor="middle" font-size="20" font-weight="400">Information joined across</text>
+<text x="605.0" y="372" text-anchor="middle" font-size="20" font-weight="400">scales</text>
+<text x="605.0" y="411" text-anchor="middle" font-size="20" font-weight="400">Candidate recipes and</text>
+<text x="605.0" y="438" text-anchor="middle" font-size="20" font-weight="400">predictions</text>
+<path d="M345,390 L430,390" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai2-arrow)"/>
+<text x="387" y="355" text-anchor="middle" font-size="20" font-weight="650" class="accent-text" fill="#7563ff">Learn</text>
+<rect x="875" y="120" width="300" height="235" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="1025.0" y="153" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Direct use</text>
+<text x="1025.0" y="195" text-anchor="middle" font-size="20" font-weight="400">Benefit: useful recipes</text>
+<text x="1025.0" y="222" text-anchor="middle" font-size="20" font-weight="400">and rapid predictions</text>
+<text x="1025.0" y="261" text-anchor="middle" font-size="20" font-weight="400">Limit: unfamiliar</text>
+<text x="1025.0" y="288" text-anchor="middle" font-size="20" font-weight="400">conditions may cause</text>
+<text x="1025.0" y="315" text-anchor="middle" font-size="20" font-weight="400">failure</text>
+<rect x="875" y="430" width="300" height="235" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="1025.0" y="463" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Reverse distillation</text>
+<text x="1025.0" y="505" text-anchor="middle" font-size="20" font-weight="400">Symbolic regression and</text>
+<text x="1025.0" y="532" text-anchor="middle" font-size="20" font-weight="400">mechanistic</text>
+<text x="1025.0" y="559" text-anchor="middle" font-size="20" font-weight="400">interpretability</text>
+<text x="1025.0" y="598" text-anchor="middle" font-size="20" font-weight="400">Goal: compact,</text>
+<text x="1025.0" y="625" text-anchor="middle" font-size="20" font-weight="400">composable explanations</text>
+<path d="M780,285 L865,285" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai2-arrow)"/>
+<path d="M780,535 L865,535" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#ai2-arrow)"/>
+<text x="600" y="742" text-anchor="middle" font-size="27" font-weight="650">A new scientific task</text>
+<text x="600" y="782" text-anchor="middle" font-size="24" font-weight="400">Study learned models, extract explanations, and test them against nature.</text>
+<text x="600" y="821" text-anchor="middle" font-size="18" font-weight="400">A proposed research workflow, not a guarantee that every model is causally correct.</text>
+</g></svg>
