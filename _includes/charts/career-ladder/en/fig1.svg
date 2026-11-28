@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1200 800" role="img" aria-labelledby="career1-title career1-desc">
+<title id="career1-title">Two employment ledgers</title><desc id="career1-desc">Technology can expand aggregate demand and employment while displacing incumbent workers. New entrants may capture opportunities that incumbents struggle to reach.</desc>
+<defs><marker id="career1-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#7563ff"/></marker></defs>
+<g font-family="system-ui, -apple-system, sans-serif" fill="currentColor">
+<text x="600" y="45" text-anchor="middle" font-size="29" font-weight="650">Employment growth and individual losses can coexist</text>
+<rect x="25" y="265" width="280" height="265" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="165.0" y="298" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">New technology</text>
+<text x="165.0" y="340" text-anchor="middle" font-size="20" font-weight="400">Lower costs for</text>
+<text x="165.0" y="367" text-anchor="middle" font-size="20" font-weight="400">existing tasks</text>
+<text x="165.0" y="406" text-anchor="middle" font-size="20" font-weight="400">Old production</text>
+<text x="165.0" y="433" text-anchor="middle" font-size="20" font-weight="400">constraints loosen</text>
+<rect x="410" y="105" width="350" height="215" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="585.0" y="138" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Incumbent workers</text>
+<text x="585.0" y="180" text-anchor="middle" font-size="20" font-weight="400">Specialized skills lose</text>
+<text x="585.0" y="207" text-anchor="middle" font-size="20" font-weight="400">value</text>
+<text x="585.0" y="246" text-anchor="middle" font-size="20" font-weight="400">Retraining and transition</text>
+<text x="585.0" y="273" text-anchor="middle" font-size="20" font-weight="400">costs</text>
+<rect x="840" y="105" width="335" height="215" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="1007.5" y="138" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Individual career</text>
+<text x="1007.5" y="167" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">outcomes</text>
+<text x="1007.5" y="209" text-anchor="middle" font-size="20" font-weight="400">Lower pay or occupational</text>
+<text x="1007.5" y="236" text-anchor="middle" font-size="20" font-weight="400">status</text>
+<text x="1007.5" y="275" text-anchor="middle" font-size="20" font-weight="400">Exit from the labor force</text>
+<rect x="410" y="435" width="350" height="215" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="585.0" y="468" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">New entrants</text>
+<text x="585.0" y="510" text-anchor="middle" font-size="20" font-weight="400">New tools as the starting</text>
+<text x="585.0" y="537" text-anchor="middle" font-size="20" font-weight="400">point</text>
+<text x="585.0" y="576" text-anchor="middle" font-size="20" font-weight="400">Respond to emerging demand</text>
+<rect x="840" y="435" width="335" height="215" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="1007.5" y="468" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Aggregate employment</text>
+<text x="1007.5" y="510" text-anchor="middle" font-size="20" font-weight="400">New occupations expand</text>
+<text x="1007.5" y="549" text-anchor="middle" font-size="20" font-weight="400">Total jobs can increase</text>
+<path d="M315,320 L400,235" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#career1-arrow)"/>
+<path d="M315,470 L400,530" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#career1-arrow)"/>
+<path d="M770,215 L830,215" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#career1-arrow)"/>
+<path d="M770,545 L830,545" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#career1-arrow)"/>
+<text x="600" y="727" text-anchor="middle" font-size="25" font-weight="650">More jobs overall do not guarantee recovery for the workers displaced.</text>
+<text x="600" y="773" text-anchor="middle" font-size="18" font-weight="400">Conceptual pathways drawn from the article’s historical examples.</text>
+</g></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1200 970" role="img" aria-labelledby="career2-title career2-desc">
+<title id="career2-title">The apprenticeship ladder under AI</title><desc id="career2-desc">A conceptual contrast between earlier automation and generative AI: codified junior tasks may be automated while experienced judgment is complemented. Preserving supervised routes into expertise remains important.</desc>
+<defs><marker id="career2-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#7563ff"/></marker></defs>
+<g font-family="system-ui, -apple-system, sans-serif" fill="currentColor">
+<text x="300" y="48" text-anchor="middle" font-size="29" font-weight="650">Earlier automation</text>
+<text x="900" y="48" text-anchor="middle" font-size="27" font-weight="650" class="accent-text" fill="#7563ff">Generative AI: a possible reversal</text>
+<path d="M600,75 V830" stroke="currentColor" stroke-opacity="0.3" stroke-dasharray="8 8"/>
+<rect x="40" y="95" width="520" height="175" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="300.0" y="128" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Tasks being automated</text>
+<text x="300.0" y="170" text-anchor="middle" font-size="20" font-weight="400">Standardized physical actions and routine</text>
+<text x="300.0" y="197" text-anchor="middle" font-size="20" font-weight="400">clerical processes</text>
+<rect x="640" y="95" width="520" height="175" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="900.0" y="128" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Tasks being automated</text>
+<text x="900.0" y="170" text-anchor="middle" font-size="20" font-weight="400">Codified knowledge: routine code, drafts and</text>
+<text x="900.0" y="197" text-anchor="middle" font-size="20" font-weight="400">basic analysis</text>
+<path d="M300,280 L300,320" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#career2-arrow)"/>
+<path d="M900,280 L900,320" stroke="#7563ff" stroke-width="3" fill="none" marker-end="url(#career2-arrow)"/>
+<rect x="40" y="335" width="520" height="190" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="300.0" y="368" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Experienced incumbents</text>
+<text x="300.0" y="410" text-anchor="middle" font-size="20" font-weight="400">Existing craft skills lose value</text>
+<text x="300.0" y="449" text-anchor="middle" font-size="20" font-weight="400">Costly adjustment to new tools and routines</text>
+<rect x="640" y="335" width="520" height="190" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="900.0" y="368" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Experienced practitioners</text>
+<text x="900.0" y="410" text-anchor="middle" font-size="20" font-weight="400">Tacit judgment can complement AI</text>
+<text x="900.0" y="449" text-anchor="middle" font-size="20" font-weight="400">Agents extend productive capacity</text>
+<rect x="40" y="570" width="520" height="190" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="300.0" y="603" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">New entrants</text>
+<text x="300.0" y="645" text-anchor="middle" font-size="20" font-weight="400">Familiarity with new tools can help</text>
+<text x="300.0" y="684" text-anchor="middle" font-size="20" font-weight="400">Access to expanding clerical and technical</text>
+<text x="300.0" y="711" text-anchor="middle" font-size="20" font-weight="400">roles</text>
+<rect x="640" y="570" width="520" height="190" rx="12" fill="#7563ff" fill-opacity="0.08" stroke="#7563ff" stroke-width="2"/>
+<text x="900.0" y="603" text-anchor="middle" font-size="24" font-weight="650" class="accent-text" fill="#7563ff">Entry-level workers</text>
+<text x="900.0" y="645" text-anchor="middle" font-size="20" font-weight="400">Training overlaps with codifiable tasks</text>
+<text x="900.0" y="684" text-anchor="middle" font-size="20" font-weight="400">Some hiring pathways narrow</text>
+<text x="600" y="827" text-anchor="middle" font-size="28" font-weight="650">Rebuild the apprenticeship ladder</text>
+<text x="600" y="872" text-anchor="middle" font-size="23" font-weight="400">Supervised validation of AI outputs, edge-case investigation and real-world feedback</text>
+<text x="600" y="923" text-anchor="middle" font-size="20" font-weight="400">A proposed mechanism—not a universal rule or a causal estimate.</text>
+</g></svg>
